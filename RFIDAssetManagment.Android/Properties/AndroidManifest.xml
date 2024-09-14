@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="1" android:versionName="1.0" package="com.companyname.rfidassetmanagment">
-    <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="31" />
-    <application android:label="RFIDAssetManagment.Android" android:theme="@style/MainTheme"></application>
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="1" android:versionName="1.0" android:installLocation="auto" package="com.companyname">
+	<uses-sdk android:minSdkVersion="21" android:targetSdkVersion="30"/>
+	<application android:label="RFIDAssetManagment.Android" android:icon="@mipmap/icon" android:name="android.app.Application" android:allowBackup="true" android:extractNativeLibs="true">
+		<provider android:name="android.support.v4.content.FileProvider" android:exported="false" android:authorities="com.companyname.fileprovider" android:grantUriPermissions="true">
+			<meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+		</provider>
+		<activity android:theme="@style/MainTheme" android:label="RFIDAssetManagment" android:icon="@mipmap/icon" android:name="crc64df423c065f8c59ac.MainActivity" android:exported="true" android:screenOrientation="portrait" android:configChanges="screenSize|orientation|keyboardHidden|keyboard">
+			<intent-filter>
+				<action android:name="android.intent.action.MAIN"/>
+				<category android:name="android.intent.category.LAUNCHER"/>
+			</intent-filter>
+		</activity>
+		<activity android:name="crc646957603ea1820544.MediaPickerActivity" android:configChanges="screenSize|orientation"/>
+		<receiver android:name="crc643f46942d9dd1fff9.PowerSaveModeBroadcastReceiver" android:enabled="true" android:exported="false"/>
+		<activity android:label="Scanner" android:name="crc6480997b3ef81bf9b2.ZxingActivity" android:configChanges="screenLayout|orientation|keyboardHidden"/>
+		<provider android:name="mono.MonoRuntimeProvider" android:exported="false" android:authorities="com.companyname.mono.MonoRuntimeProvider.__mono_init__" android:initOrder="1999999999"/>
+	</application>
+	<uses-feature android:name="android.hardware.usb.host"/>
+	<uses-feature android:name="android.hardware.bluetooth_le" android:required="true"/>
+	<uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+	<uses-feature android:name="android.hardware.camera" android:required="false"/>
+	<uses-permission android:name="android.permission.CAMERA"/>
+	<uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+	<uses-permission android:name="android.permission.BLUETOOTH"/>
+	<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+	<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+	<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+	<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+	<uses-permission android:name="android.permission.BLUETOOTH_PRIVILEGED"/>
+	<uses-permission android:name="android.permission.INTERNET"/>
 </manifest>
