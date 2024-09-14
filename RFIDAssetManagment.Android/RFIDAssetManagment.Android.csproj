@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
@@ -63,6 +63,27 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
+    <AndroidNativeLibrary Include="lib\arm64-v8a\libdevapi.so" />
+    <AndroidNativeLibrary Include="lib\arm64-v8a\libDeviceAPI.so" />
+    <AndroidNativeLibrary Include="lib\arm64-v8a\libe_sqlite3.so" />
+    <AndroidNativeLibrary Include="lib\arm64-v8a\libirdaSerialPort.so" />
+    <AndroidNativeLibrary Include="lib\arm64-v8a\libModuleAPIJni.so" />
+    <AndroidNativeLibrary Include="lib\arm64-v8a\libmono-btls-shared.so" />
+    <AndroidNativeLibrary Include="lib\arm64-v8a\libmono-native.so" />
+    <AndroidNativeLibrary Include="lib\arm64-v8a\libmonodroid.so" />
+    <AndroidNativeLibrary Include="lib\arm64-v8a\libmonosgen-2.0.so" />
+    <AndroidNativeLibrary Include="lib\arm64-v8a\libserial_port.so" />
+    <AndroidNativeLibrary Include="lib\arm64-v8a\libxa-internal-api.so" />
+    <AndroidNativeLibrary Include="lib\arm64-v8a\libxamarin-app.so" />
+    <AndroidNativeLibrary Include="lib\armeabi-v7a\libDeviceAPI.so" />
+    <AndroidNativeLibrary Include="lib\armeabi-v7a\libe_sqlite3.so" />
+    <AndroidNativeLibrary Include="lib\armeabi-v7a\libmono-btls-shared.so" />
+    <AndroidNativeLibrary Include="lib\armeabi-v7a\libmono-native.so" />
+    <AndroidNativeLibrary Include="lib\armeabi-v7a\libmonodroid.so" />
+    <AndroidNativeLibrary Include="lib\armeabi-v7a\libmonosgen-2.0.so" />
+    <AndroidNativeLibrary Include="lib\armeabi-v7a\libserial_port.so" />
+    <AndroidNativeLibrary Include="lib\armeabi-v7a\libxa-internal-api.so" />
+    <AndroidNativeLibrary Include="lib\armeabi-v7a\libxamarin-app.so" />
     <None Include="Resources\AboutResources.txt" />
     <None Include="Assets\AboutAssets.txt" />
     <None Include="Properties\AndroidManifest.xml" />
@@ -92,5 +113,5 @@
       <Name>RFIDAssetManagment</Name>
     </ProjectReference>
   </ItemGroup>
- <Import Project="$(MSBuildExtensionsPath)\Xamarin\Android\Xamarin.Android.CSharp.targets" />
+  <Import Project="$(MSBuildExtensionsPath)\Xamarin\Android\Xamarin.Android.CSharp.targets" />
 </Project>
